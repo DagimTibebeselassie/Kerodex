@@ -20,8 +20,8 @@
     "test:demo-listings": "node scripts/test-demo-listings.js"
   },
   "dependencies": {
-    "pg": "^8.13.1",
-    "twilio": "^6.0.2"
+    "pg": "^8.23.0",
+    "twilio": "^6.1.0"
   },
   "engines": {
     "node": ">=20"
